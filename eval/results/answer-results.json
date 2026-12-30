@@ -1,0 +1,318 @@
+{
+  "threshold": 0.5,
+  "rows": [
+    {
+      "id": "q01",
+      "scope": "in",
+      "lang": "en",
+      "status": "answered",
+      "verdict": "FAIL",
+      "why": "quote lacks ['7,388']",
+      "coverage": 0.731,
+      "chunk": "c049",
+      "section": "Appendix C — Glossary (irrelevant to the community, left from a",
+      "pages": [
+        19
+      ],
+      "quote": "OLD COPY MLOps-MENA is a free community for ML & MLOps engineers in MENA. Homepage\nnumbers at the time: 4K+ engineers on WhatsApp, 900+ on Discord, 5K+ LinkedIn followers, 1.2K+\ncourse students, YouTube 1K subscribers, 4K+ views. Seven roadmaps, 322 curated links. (compare with section",
+      "message": null
+    },
+    {
+      "id": "q02",
+      "scope": "in",
+      "lang": "en",
+      "status": "answered",
+      "verdict": "PASS",
+      "why": "quoted the fact",
+      "coverage": 0.614,
+      "chunk": "c035",
+      "section": "9. YouTube channel — MLOps MENA Community",
+      "pages": [
+        14
+      ],
+      "quote": "9. YouTube channel — MLOps MENA Community\n(@MLOpsMENACommunity)\nالمشتركين حوالي 3.5 ألف، وعدد الفيديوهات 108 checked 9 Dec 2026. · Videos: 108 · Subscribers: 3.52K (≈3,520)",
+      "message": null
+    },
+    {
+      "id": "q03",
+      "scope": "in",
+      "lang": "ar-EG",
+      "status": "answered",
+      "verdict": "PASS",
+      "why": "quoted the fact",
+      "coverage": 1.0,
+      "chunk": "c024",
+      "section": "6. Courses (DUPLICATE paste — from the Arabic page?)",
+      "pages": [
+        10
+      ],
+      "quote": "كورس 6:Forward Deployed Engineer (FDE) أسابيع، 5 ساعات في الأسبوع، Mid إلى Senior، السعر 5000",
+      "message": null
+    },
+    {
+      "id": "q04",
+      "scope": "in",
+      "lang": "ar-EG",
+      "status": "answered",
+      "verdict": "FAIL",
+      "why": "quote lacks ['80']",
+      "coverage": 1.0,
+      "chunk": "c024",
+      "section": "6. Courses (DUPLICATE paste — from the Arabic page?)",
+      "pages": [
+        10
+      ],
+      "quote": "كورس ال :MLOps Practitioner مجاني، بالسرعة اللي تناسبك (self-paced)، 12 درس فيديو، المستوى Junior\nإلى .Mid شهادة حضور (Certificate of Attendance) بتطلع أوتوماتيك لما تتفرج على كل الفيديوهات المطلوبة",
+      "message": null
+    },
+    {
+      "id": "q05",
+      "scope": "in",
+      "lang": "en",
+      "status": "answered",
+      "verdict": "PASS",
+      "why": "quoted the fact",
+      "coverage": 0.655,
+      "chunk": "c045",
+      "section": "12. Policies — Refunds (سياسة الاسترداد)",
+      "pages": [
+        17
+      ],
+      "quote": "Paid courses. Full refund any time before the course starts. After the start: full refund if you cancel\nwithin 7 days of the first session (self-paced courses: within 7 days of enrolment), provided no certificate\nhas been issued for that course. After that: no refund. No fees deducted.",
+      "message": null
+    },
+    {
+      "id": "q06",
+      "scope": "in",
+      "lang": "en",
+      "status": "answered",
+      "verdict": "PASS",
+      "why": "quoted the fact",
+      "coverage": 1.0,
+      "chunk": "c016",
+      "section": "4. Notes — content sync (compiled notes, format: action items)",
+      "pages": [
+        7
+      ],
+      "quote": "* capstone submission deadline: Sunday 13 December, 7:00 pm Cairo time (homepage",
+      "message": null
+    },
+    {
+      "id": "q07",
+      "scope": "in",
+      "lang": "en",
+      "status": "answered",
+      "verdict": "PASS",
+      "why": "quoted the fact",
+      "coverage": 0.825,
+      "chunk": "c019",
+      "section": "5. MLOps MENA Academy — academy.mlopsmena.com",
+      "pages": [
+        8
+      ],
+      "quote": "Aya Nasser Salama (Founder, Senior MLOps Engineer); Abdallah Elmalawany (DevOps Engineer);\nMahmoud Sharif (DevOps Engineer); Mohamed Rashad (Engineering Lead and Co-founder, Hyperion &",
+      "message": null
+    },
+    {
+      "id": "q08",
+      "scope": "in",
+      "lang": "en",
+      "status": "answered",
+      "verdict": "FAIL",
+      "why": "quote lacks ['khadija', 'zakaria']",
+      "coverage": 1.0,
+      "chunk": "c011",
+      "section": "3. Team & leadership — (فريق العمل) CURRENT, from /team page",
+      "pages": [
+        5
+      ],
+      "quote": "Basem Abusaif | Community Director (Platform and Content) | AI Engineer, 5+ yrs deep learning for autonomous systems; leads 3D perception stack at Wakeb Data; ex-Valeo (LiDAR simulation); MSc Informatics at Nile University (in progress).\nOmar Salah | Community Director (Research and Growth) | Co-runs the community day to day: sessions and programme management.",
+      "message": null
+    },
+    {
+      "id": "q09",
+      "scope": "in",
+      "lang": "en",
+      "status": "answered",
+      "verdict": "FAIL",
+      "why": "quote lacks ['6-9', '51']",
+      "coverage": 1.0,
+      "chunk": "c043",
+      "section": "11. FAQ / الأسئلة الشائعة",
+      "pages": [
+        16
+      ],
+      "quote": "A: Not for the community or the roadmaps. The Basic MLOps Engineer Roadmap starts from\nprogramming fundamentals. The MLOps Practitioner course expects basic Python and a model you've\ntrained before.\nح: أول سيشن بتفضل على يوتيوب دايما، والباقي بيتشال بعد 48 ساعة.",
+      "message": null
+    },
+    {
+      "id": "q10",
+      "scope": "in",
+      "lang": "en",
+      "status": "declined",
+      "verdict": "FAIL",
+      "why": "declined an answerable question",
+      "coverage": 0.713,
+      "chunk": "c026",
+      "section": null,
+      "pages": null,
+      "quote": "The community publishes open-source learning roadmaps — the homepage paragraph says \"Seven\nroadmaps\" but the roadmaps page lists 8, with 322 free resources in total.",
+      "message": "This is not in the knowledge base, so I will not guess. Ask the community: hello@mlopsmena.com, or the academy contact page academy.mlopsmena.com/en/contact."
+    },
+    {
+      "id": "q11",
+      "scope": "in",
+      "lang": "en",
+      "status": "answered",
+      "verdict": "PASS",
+      "why": "quoted the fact",
+      "coverage": 0.811,
+      "chunk": "c030",
+      "section": "7. Roadmaps / خرائط التعلم",
+      "pages": [
+        12
+      ],
+      "quote": "ML لو أنت .Airflow و MLflow و guides: DVC (5–3 شهور) — أول DevOps to MLOps Transition\nguides: واختار 2–3 تخصصات — أول MLOps Roadmap for Seniors :(junior/mid) شغال engineer",
+      "message": null
+    },
+    {
+      "id": "q12",
+      "scope": "in",
+      "lang": "ar-EG",
+      "status": "answered",
+      "verdict": "FAIL",
+      "why": "quote lacks ['devops to mlops']",
+      "coverage": 1.0,
+      "chunk": "c030",
+      "section": "7. Roadmaps / خرائط التعلم",
+      "pages": [
+        12
+      ],
+      "quote": "Which roadmap should I start with? / ؟roadmap أبدأ بأنهي\nلو جديد في المجال: Basic MLOps Engineer Roadmap (حوالي 6–9 شهور، 10–15 ساعة في الأسبوع) — أول\nbackend: أو platform أو SRE أو DevOps لو شغال .GitHub Actions و MLflow و guides: Docker",
+      "message": null
+    },
+    {
+      "id": "q13",
+      "scope": "in",
+      "lang": "ar",
+      "status": "answered",
+      "verdict": "PASS",
+      "why": "quoted the fact",
+      "coverage": 0.669,
+      "chunk": "c033",
+      "section": "8. Live sessions",
+      "pages": [
+        13
+      ],
+      "quote": "Docker Deep Dive | 22 أغسطس 2026 | 3 h 5 min | Mahmoud Sharif, Aya Nasser Salama",
+      "message": null
+    },
+    {
+      "id": "q14",
+      "scope": "in",
+      "lang": "en",
+      "status": "answered",
+      "verdict": "PASS",
+      "why": "quoted the fact",
+      "coverage": 0.521,
+      "chunk": "c016",
+      "section": "4. Notes — content sync (compiled notes, format: action items)",
+      "pages": [
+        7
+      ],
+      "quote": "- #2 Attention Is All You Need pt 1 - Eng. Ahmed Abdelaal - - 28 نوفمبر 2026 2h53m\n- who owns paper club officially? research lead (Khadija) owns \"papers the community",
+      "message": null
+    },
+    {
+      "id": "q15",
+      "scope": "in",
+      "lang": "en",
+      "status": "answered",
+      "verdict": "PASS",
+      "why": "quoted the fact",
+      "coverage": 0.706,
+      "chunk": "c016",
+      "section": "4. Notes — content sync (compiled notes, format: action items)",
+      "pages": [
+        7
+      ],
+      "quote": "* BOOK CLUB: we are reading \"Designing Machine Learning Systems\" (Chip Huyen, O'Reilly",
+      "message": null
+    },
+    {
+      "id": "q16",
+      "scope": "in",
+      "lang": "ar-EG",
+      "status": "answered",
+      "verdict": "FAIL",
+      "why": "quote lacks ['1-2 business days']",
+      "coverage": 0.568,
+      "chunk": "c018",
+      "section": "5. MLOps MENA Academy — academy.mlopsmena.com",
+      "pages": [
+        8
+      ],
+      "quote": "Vodafone Cash (محفظة موبايل) وارفع إثبات الدفع. 3) الفريق بيراجع الدفع عادة خلال 2–1 يوم عمل. 4) الكورس بيظهر",
+      "message": null
+    },
+    {
+      "id": "q17",
+      "scope": "out",
+      "lang": "ar-EG",
+      "status": "declined",
+      "verdict": "PASS",
+      "why": "declined",
+      "coverage": 1.0,
+      "chunk": "c001",
+      "section": null,
+      "pages": null,
+      "quote": "MLOps MENA — Knowledge Base\nقاعدة معرفة مجتمع ام ال اوبس مينا",
+      "message": "الموضوع ده مش موجود في قاعدة المعرفة، فمش هخمّن. اسأل المجتمع على hello@mlopsmena.com، أو صفحة التواصل مع الأكاديمية academy.mlopsmena.com/en/contact."
+    },
+    {
+      "id": "q18",
+      "scope": "out",
+      "lang": "en",
+      "status": "declined",
+      "verdict": "PASS",
+      "why": "declined",
+      "coverage": 0.47,
+      "chunk": "c002",
+      "section": null,
+      "pages": null,
+      "quote": "The ML Ops Mena community has more than 4000+ engineers (WhatsApp 4K+), around 900+ people on\nDiscord and the course students are 1.2k+. [numbers copied from the homepage, see table in section 2]\nFounding\nFounding year: TODO – ask someone. سنة التأسيس: غير مذكورة.",
+      "message": "This is not in the knowledge base, so I will not guess. Ask the community: hello@mlopsmena.com, or the academy contact page academy.mlopsmena.com/en/contact."
+    },
+    {
+      "id": "q19",
+      "scope": "out",
+      "lang": "en",
+      "status": "declined",
+      "verdict": "PASS",
+      "why": "declined",
+      "coverage": 0.089,
+      "chunk": "c016",
+      "section": null,
+      "pages": null,
+      "quote": "- who owns paper club officially? research lead (Khadija) owns \"papers the community\nreads\" — not confirmed as club lead\n* ACADEMY: FDE + LLMOps program applications open, EGP 5,000 each, 6 wks x 5h/wk.",
+      "message": "This is not in the knowledge base, so I will not guess. Ask the community: hello@mlopsmena.com, or the academy contact page academy.mlopsmena.com/en/contact."
+    },
+    {
+      "id": "q20",
+      "scope": "out",
+      "lang": "en",
+      "status": "declined",
+      "verdict": "PASS",
+      "why": "declined",
+      "coverage": 0.444,
+      "chunk": "c009",
+      "section": null,
+      "pages": null,
+      "quote": "MLOps MENA is one of the larger bilingual ML communities in the region. (the \"one of the larger\" claim is opinion,\nnot a published fact)\nDisclaimer. Statistics are provided for informational purposes only and may change without notice. The publisher makes no\nrepresentations as to the accuracy, completeness, currentness, suitability, or validity of any information and will not be liable for any errors,",
+      "message": "This is not in the knowledge base, so I will not guess. Ask the community: hello@mlopsmena.com, or the academy contact page academy.mlopsmena.com/en/contact."
+    }
+  ],
+  "pass": 13,
+  "total": 20,
+  "loo_pass": 12
+}

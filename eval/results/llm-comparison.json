@@ -1,0 +1,476 @@
+{
+ "key_file_used": true,
+ "summary": {
+  "extractive": {
+   "in_scope": "9/16",
+   "out_scope": "4/4",
+   "total": "13/20"
+  },
+  "generative": {
+   "in_scope": "14/16",
+   "out_scope": "4/4",
+   "total": "18/20"
+  },
+  "generative_span_only": {
+   "in_scope": "14/16",
+   "out_scope": "4/4",
+   "total": "18/20"
+  }
+ },
+ "rows": [
+  {
+   "id": "q01",
+   "scope": "in",
+   "lang": "en",
+   "extractive": "answered",
+   "extractive_verdict": "FAIL",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "answered",
+    "provider": "gemini"
+   },
+   "answer": "According to the live LinkedIn page, MLOps MENA has 7,388 followers (as of 9 Dec 2026, which is newer than the homepage figure), whereas the homepage figure is 5K+.",
+   "quote": "LinkedIn followers | 5K+ (homepage) | see next row ↓\nLinkedIn followers (live page) | 7,388 | linkedin.com/company/mlops-mena, 9 Dec 2026 | newer than the homepage figure",
+   "chunk": "c005",
+   "section": "2. Statistics — community size (الأرقام)",
+   "pages": [
+    3
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q02",
+   "scope": "in",
+   "lang": "en",
+   "extractive": "answered",
+   "extractive_verdict": "PASS",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "unavailable",
+    "reason": "provider error - HTTP 404 NOT_FOUND",
+    "fell_back_to": "extractive"
+   },
+   "answer": null,
+   "quote": "9. YouTube channel — MLOps MENA Community\n(@MLOpsMENACommunity)\nالمشتركين حوالي 3.5 ألف، وعدد الفيديوهات 108 checked 9 Dec 2026. · Videos: 108 · Subscribers: 3.52K (≈3,520)",
+   "chunk": "c035",
+   "section": "9. YouTube channel — MLOps MENA Community",
+   "pages": [
+    14
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q03",
+   "scope": "in",
+   "lang": "ar-EG",
+   "extractive": "answered",
+   "extractive_verdict": "PASS",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "unavailable",
+    "reason": "provider error - HTTP 404 NOT_FOUND",
+    "fell_back_to": "extractive"
+   },
+   "answer": null,
+   "quote": "كورس 6:Forward Deployed Engineer (FDE) أسابيع، 5 ساعات في الأسبوع، Mid إلى Senior، السعر 5000",
+   "chunk": "c024",
+   "section": "6. Courses (DUPLICATE paste — from the Arabic page?)",
+   "pages": [
+    10
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q04",
+   "scope": "in",
+   "lang": "ar-EG",
+   "extractive": "answered",
+   "extractive_verdict": "FAIL",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "answered",
+    "provider": "gemini"
+   },
+   "answer": "علشان تآخد شهادة كورس الـ MLOps Practitioner، محتاج تتفرج على كل الفيديوهات المطلوبة للآخر وتجيب 80٪ أو أكتر في كويز كل سيشن، والشهادة بتطلع أوتوماتيك.",
+   "quote": "Watch all required videos to the end (or mark complete) and score at least 80 % on every session quiz. Issued automatically.",
+   "chunk": "c043",
+   "section": "11. FAQ / الأسئلة الشائعة",
+   "pages": [
+    16
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q05",
+   "scope": "in",
+   "lang": "en",
+   "extractive": "answered",
+   "extractive_verdict": "PASS",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "answered",
+    "provider": "gemini"
+   },
+   "answer": "Yes, you get a full refund if you cancel within 7 days of the first session, provided no certificate has been issued for that course.",
+   "quote": "After the start: full refund if you cancel\nwithin 7 days of the first session (self-paced courses: within 7 days of enrolment), provided no certificate\nhas been issued for that course.",
+   "chunk": "c045",
+   "section": "12. Policies — Refunds (سياسة الاسترداد)",
+   "pages": [
+    17
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q06",
+   "scope": "in",
+   "lang": "en",
+   "extractive": "answered",
+   "extractive_verdict": "PASS",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "answered",
+    "provider": "gemini"
+   },
+   "answer": "The capstone submission deadline is Sunday 13 December, 7:00 pm Cairo time.",
+   "quote": "capstone submission deadline: Sunday 13 December, 7:00 pm Cairo time (homepage banner)",
+   "chunk": "c016",
+   "section": "4. Notes — content sync (compiled notes, format: action items)",
+   "pages": [
+    7
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q07",
+   "scope": "in",
+   "lang": "en",
+   "extractive": "answered",
+   "extractive_verdict": "PASS",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "answered",
+    "provider": "gemini"
+   },
+   "answer": "MLOps MENA was founded by Aya Nasser Salama, and the passages do not state if there is a co-founder.",
+   "quote": "Aya Nasser Salama آية ناصر سلامة | Founder; team lead, AI Learning & Mentorship",
+   "chunk": "c011",
+   "section": "3. Team & leadership — (فريق العمل) CURRENT, from /team page",
+   "pages": [
+    5
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q08",
+   "scope": "in",
+   "lang": "en",
+   "extractive": "answered",
+   "extractive_verdict": "FAIL",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "answered",
+    "provider": "gemini"
+   },
+   "answer": "Khadija Ahaidous leads AI research and Zakaria Ahmed leads AI content.",
+   "quote": "AI Content Lead (roadmaps, articles, session materials) | Zakaria Ahmed\nAI Research Lead (research direction, papers the community reads & publishes, academic mentoring) | Khadija Ahaidous",
+   "chunk": "c013",
+   "section": "3. Team & leadership — (فريق العمل) CURRENT, from /team page",
+   "pages": [
+    5
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q09",
+   "scope": "in",
+   "lang": "en",
+   "extractive": "answered",
+   "extractive_verdict": "FAIL",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "answered",
+    "provider": "gemini"
+   },
+   "answer": "The Basic MLOps Engineer roadmap takes 6–9 months (10–15 hours per week) and contains 5 phases and 51 resources.",
+   "quote": "Basic MLOps Engineer | Beginner → job-ready | 6–9 months · 10–15h/wk | 5 | 51",
+   "chunk": "c027",
+   "section": "7. Roadmaps / خرائط التعلم",
+   "pages": [
+    11
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q10",
+   "scope": "in",
+   "lang": "en",
+   "extractive": "declined",
+   "extractive_verdict": "FAIL",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "answered",
+    "provider": "gemini"
+   },
+   "answer": "The roadmaps page lists 8 roadmaps, with 322 free resources in total.",
+   "quote": "the roadmaps page lists 8, with 322 free resources in total.",
+   "chunk": "c026",
+   "section": "7. Roadmaps / خرائط التعلم",
+   "pages": [
+    11
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q11",
+   "scope": "in",
+   "lang": "en",
+   "extractive": "answered",
+   "extractive_verdict": "PASS",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "answered",
+    "provider": "gemini"
+   },
+   "answer": "The DevOps to MLOps Transition roadmap takes 3–5 months, 10–15 hours per week (stated in P1 as 3-5 شهور و 10-15 ساعة في الأسبوع, and in P4 as 5–3 شهور، 15–10 ساعة أسبوعيا).",
+   "quote": "DevOps to MLOps Transition | DevOps → MLOps | 5–3 شهور، 15–10 ساعة أسبوعيا | 5 | 31",
+   "chunk": "c027",
+   "section": "7. Roadmaps / خرائط التعلم",
+   "pages": [
+    11
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q12",
+   "scope": "in",
+   "lang": "ar-EG",
+   "extractive": "answered",
+   "extractive_verdict": "FAIL",
+   "generative": "answered",
+   "generative_verdict": "FAIL",
+   "generative_span_verdict": "FAIL",
+   "llm": {
+    "status": "unavailable",
+    "reason": "provider error - HTTP 404 NOT_FOUND",
+    "fell_back_to": "extractive"
+   },
+   "answer": null,
+   "quote": "Which roadmap should I start with? / ؟roadmap أبدأ بأنهي\nلو جديد في المجال: Basic MLOps Engineer Roadmap (حوالي 6–9 شهور، 10–15 ساعة في الأسبوع) — أول\nbackend: أو platform أو SRE أو DevOps لو شغال .GitHub Actions و MLflow و guides: Docker",
+   "chunk": "c030",
+   "section": "7. Roadmaps / خرائط التعلم",
+   "pages": [
+    12
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q13",
+   "scope": "in",
+   "lang": "ar",
+   "extractive": "answered",
+   "extractive_verdict": "PASS",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "answered",
+    "provider": "gemini"
+   },
+   "answer": "كانت جلسة Docker Deep Dive في تاريخ 22 أغسطس 2026، وكانت مدتها 3 h 5 min، وقدمها محمود شريف وآية ناصر سلامة.",
+   "quote": "Docker Deep Dive | 22 أغسطس 2026 | 3 h 5 min | Mahmoud Sharif, Aya Nasser Salama",
+   "chunk": "c033",
+   "section": "8. Live sessions",
+   "pages": [
+    13
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q14",
+   "scope": "in",
+   "lang": "en",
+   "extractive": "answered",
+   "extractive_verdict": "PASS",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "answered",
+    "provider": "gemini"
+   },
+   "answer": "The second Paper Club episode is \"Attention Is All You Need pt 1\", presented by Eng. Ahmed Abdelaal, and it is 2h53m long.",
+   "quote": "- #2 Attention Is All You Need pt 1 - Eng. Ahmed Abdelaal - - 28 نوفمبر 2026 2h53m",
+   "chunk": "c016",
+   "section": "4. Notes — content sync (compiled notes, format: action items)",
+   "pages": [
+    7
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q15",
+   "scope": "in",
+   "lang": "en",
+   "extractive": "answered",
+   "extractive_verdict": "PASS",
+   "generative": "answered",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "answered",
+    "provider": "gemini"
+   },
+   "answer": "The Book Club is reading \"Designing Machine Learning Systems\" by Chip Huyen, presented by Eng. Ahmed Abdelaal, and the discussion is in Egyptian Arabic with English terminology.",
+   "quote": "The MLOps MENA Book Club reads \"Designing Machine Learning Systems\" by Chip Huyen\n(O'Reilly, النقاشس بالعربي (مصري) مع المصطلحات بالإنجليزي، والمقدم م. أحمد عبدالعال. .(2022 Presenter: Eng.\n\nAhmed Abdelaal.",
+   "chunk": "c039",
+   "section": "10. Book Club & Paper Club / نادي الكتاب ونادي الأوراق البحثية",
+   "pages": [
+    15
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q16",
+   "scope": "in",
+   "lang": "ar-EG",
+   "extractive": "answered",
+   "extractive_verdict": "FAIL",
+   "generative": "answered",
+   "generative_verdict": "FAIL",
+   "generative_span_verdict": "FAIL",
+   "llm": {
+    "status": "answered",
+    "provider": "gemini"
+   },
+   "answer": "الفريق بيراجع الدفع عادة خلال يوم لـ يومين عمل.",
+   "quote": "الفريق بيراجع الدفع عادة خلال 2–1 يوم عمل.",
+   "chunk": "c018",
+   "section": "5. MLOps MENA Academy — academy.mlopsmena.com",
+   "pages": [
+    8
+   ],
+   "damaged": false
+  },
+  {
+   "id": "q17",
+   "scope": "out",
+   "lang": "ar-EG",
+   "extractive": "declined",
+   "extractive_verdict": "PASS",
+   "generative": "declined",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "declined",
+    "provider": "gemini",
+    "declined_from": "not-stated answer"
+   },
+   "answer": null,
+   "quote": null,
+   "chunk": null,
+   "section": null,
+   "pages": null,
+   "damaged": null
+  },
+  {
+   "id": "q18",
+   "scope": "out",
+   "lang": "en",
+   "extractive": "declined",
+   "extractive_verdict": "PASS",
+   "generative": "declined",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "declined",
+    "provider": "gemini"
+   },
+   "answer": null,
+   "quote": null,
+   "chunk": null,
+   "section": null,
+   "pages": null,
+   "damaged": null
+  },
+  {
+   "id": "q19",
+   "scope": "out",
+   "lang": "en",
+   "extractive": "declined",
+   "extractive_verdict": "PASS",
+   "generative": "declined",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "declined",
+    "provider": "gemini"
+   },
+   "answer": null,
+   "quote": null,
+   "chunk": null,
+   "section": null,
+   "pages": null,
+   "damaged": null
+  },
+  {
+   "id": "q20",
+   "scope": "out",
+   "lang": "en",
+   "extractive": "declined",
+   "extractive_verdict": "PASS",
+   "generative": "declined",
+   "generative_verdict": "PASS",
+   "generative_span_verdict": "PASS",
+   "llm": {
+    "status": "declined",
+    "provider": "gemini"
+   },
+   "answer": null,
+   "quote": null,
+   "chunk": null,
+   "section": null,
+   "pages": null,
+   "damaged": null
+  }
+ ],
+ "fixed": [
+  "q01",
+  "q04",
+  "q08",
+  "q09",
+  "q10"
+ ],
+ "still_failing": [
+  "q12",
+  "q16"
+ ],
+ "regressed": [],
+ "answered_out_of_scope": [],
+ "fell_back": [
+  "q02",
+  "q03",
+  "q12"
+ ]
+}

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اسأل قاعدة معرفة MLOps MENA · MLOps MENA knowledge base</title>
+<style>
+  :root {
+    --ink: #16181c;
+    --muted: #5d6470;
+    --line: #d9dce1;
+    --panel: #f6f7f8;
+    --accent: #2b3a2f;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 2.5rem 1.25rem 4rem;
+    background: #fff;
+    color: var(--ink);
+    font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+          Arial, "Noto Sans", "Noto Naskh Arabic", "Segoe UI Arabic", sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; }
+
+  h1 { font-size: 1.25rem; font-weight: 650; margin: 0 0 .3rem; }
+  .sub { color: var(--muted); font-size: .9rem; margin: 0 0 .9rem; }
+  .lead { margin: 0 0 .4rem; font-size: .97rem; }
+  .lead-en { color: var(--muted); font-size: .88rem; margin: 0 0 2rem; }
+
+  h2 { font-size: 1rem; font-weight: 650; margin: 2.2rem 0 .8rem; }
+
+  form { display: flex; gap: .5rem; margin: 0 0 .9rem; }
+  label { display: block; font-size: .85rem; color: var(--muted); margin: 0 0 .35rem; }
+  input[type="text"] {
+    flex: 1 1 auto; min-width: 0;
+    font: inherit; color: inherit;
+    padding: .65rem .75rem;
+    border: 1px solid var(--line); border-radius: 8px;
+    background: #fff;
+  }
+  input[type="text"]:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  button {
+    font: inherit; padding: .65rem 1.1rem; cursor: pointer;
+    border: 1px solid var(--accent); border-radius: 999px;
+    background: var(--accent); color: #fff;
+  }
+  button:hover { background: #1f2b22; }
+  button.plain {
+    background: #fff; color: var(--ink); border-color: var(--line);
+    padding: .4rem .75rem; font-size: .87rem; border-radius: 999px;
+  }
+  button.plain:hover { background: var(--panel); }
+  button.plain.off { border-style: dashed; color: var(--muted); }
+
+  .examples { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center;
+              margin: 0 0 2rem; font-size: .85rem; color: var(--muted); }
+
+  #result:empty { display: none; }
+  .card { border: 1px solid var(--line); border-radius: 12px;
+          background: var(--panel); padding: 1rem 1.1rem; }
+  .status { font-size: .76rem; letter-spacing: .06em; text-transform: uppercase;
+            color: var(--muted); margin: 0 0 .85rem; }
+  .status.declined { color: #7a4a00; }
+
+  blockquote {
+    margin: 0 0 .9rem; padding: 0 .95rem 0 0;
+    border-right: 3px solid var(--ink);
+    font-size: 1.02rem; white-space: pre-wrap; overflow-wrap: anywhere;
+    /* each line of a mixed Arabic/Latin quote reads in its own direction */
+    unicode-bidi: plaintext;
+  }
+  .cite { color: var(--muted); font-size: .86rem; margin: 0 0 1.1rem; }
+  .cite .dot { padding: 0 .45rem; color: var(--line); }
+  .note {
+    background: #fff8e6; border: 1px solid #e8d9a8; border-radius: 8px;
+    padding: .7rem .8rem; font-size: .87rem; margin: 0 0 1.1rem; color: #4a3c12;
+  }
+  .message { margin: 0 0 .9rem; }
+  .why { color: var(--muted); font-size: .87rem; margin: 0 0 1.1rem; }
+
+  details { border-top: 1px solid var(--line); padding-top: .8rem; }
+  summary { cursor: pointer; font-size: .87rem; color: var(--muted); }
+  summary:hover { color: var(--ink); }
+  .source {
+    margin: .8rem 0 0; padding: .9rem;
+    background: #fff; border: 1px solid var(--line); border-radius: 8px;
+    font-size: .84rem; line-height: 1.65; white-space: pre-wrap;
+    overflow-wrap: anywhere; max-height: 22rem; overflow: auto;
+  }
+  .source > div { min-height: 1.2em; }
+  .source mark { background: #fdf0b8; color: inherit; padding: .05em 0; }
+  .source .head { color: var(--muted); }
+
+  dl.facts { margin: 0; }
+  dl.facts dt { font-weight: 600; font-size: .9rem; margin-top: .9rem; }
+  dl.facts dd { margin: .15rem 0 0; color: var(--muted); font-size: .9rem; }
+  .facts-ar { margin: 1rem 0 0; font-size: .9rem; }
+
+  footer {
+    margin: 3rem 0 0; padding-top: 1.1rem; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: .82rem;
+  }
+  footer p { margin: 0 0 .5rem; }
+  footer code { font-size: .95em; }
+  .hidden { display: none; }
+
+  @media (min-width: 768px) {
+    form { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: .5rem; }
+    form label { grid-column: 1 / -1; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>اسأل قاعدة معرفة MLOps MENA</h1>
+  <p class="sub">Ask the MLOps MENA knowledge base · 50 passages · no model · answers are quotes</p>
+  <p class="lead">اكتب سؤالك بالعربي أو بالإنجليزي. الصفحة بتلاقي المقطع اللي فيه الإجابة وتقتبسه زي ما
+    هو، مع القسم والصفحة اللي جه منهم. ولو الملف مش فيه الإجابة، بتقول كده بدل ما تخمّن.</p>
+  <p class="lead-en">Type a question in Arabic or English. The page finds the passage that carries the
+    answer and quotes it, with the section and page it came from. When the document does not carry
+    the answer, it says so instead of guessing.</p>
+
+  <h2>اسأل سؤال · Ask a question</h2>
+  <label for="q">سؤالك · Your question</label>
+  <form id="ask" autocomplete="off">
+    <input id="q" type="text" dir="auto" placeholder="كام عدد الـroadmaps؟"
+           aria-label="سؤالك · Your question">
+    <button type="submit">اسأل · Ask</button>
+  </form>
+
+  <div class="examples" id="examples">
+    <span>جرّب واحد · Try one</span>
+  </div>
+
+  <section id="result" aria-live="polite"></section>
+
+  <h2>إزاي الصفحة بتجاوب · How this page answers</h2>
+  <dl class="facts">
+    <dt>Retrieval</dt>
+    <dd>BM25 over 50 passages, each tagged with its section and page. No embedding model, so the
+      whole page is a static file.</dd>
+    <dt>Answer</dt>
+    <dd>A verbatim run of consecutive lines from the winning passage, never a paraphrase.</dd>
+    <dt>Refusal</dt>
+    <dd>When the evidence does not carry the question, the page declines and points to the
+      community channels.</dd>
+    <dt>Measured</dt>
+    <dd>13 of 20 evaluation questions answered correctly, all 4 out-of-scope questions declined;
+      the repository README has the row-by-row table.</dd>
+  </dl>
+  <p class="facts-ar">الصفحة دي بتستخدم نفس المحرّك ونفس الـ 50 مقطع اللي في النسخة اللي في المستودع:
+    مفيش موديل لغوي ومفيش سيرفر، وكل إجابة اقتباس من الملف نفسه.</p>
+
+  <footer>
+    <p>Everything runs in this page: 50 chunks, BM25 search, no server, no model, no network.
+       Nothing is generated — every answer is text copied from the knowledge base.</p>
+    <p>On the 20 evaluation questions this branch reaches 9 of 16 answerable, 4 of 4 correctly declined, 13 of 20 in total.
+       The Python system also fuses a dense retrieval model that cannot run here; that is the one difference.</p>
+    <p>Source: <code>mlops-mena-knowledge-base-messy.pdf</code>, 19 pages, Arabic and English.</p>
+  </footer>
+</main>
+
+<script src="data.js"></script>
+<script src="answer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

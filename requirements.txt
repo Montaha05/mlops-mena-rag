@@ -1,0 +1,6 @@
+pymupdf>=1.24
+pdfplumber>=0.11
+numpy>=1.26
+faiss-cpu>=1.8          # the vector store; src/retrieval.py falls back to numpy if it is absent
+onnxruntime>=1.17
+tokenizers>=0.15

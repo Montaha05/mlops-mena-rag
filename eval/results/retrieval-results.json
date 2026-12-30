@@ -1,0 +1,690 @@
+{
+  "chunks": 50,
+  "questions": 16,
+  "strict": {
+    "dense": {
+      "recall@1": 0.5625,
+      "recall@3": 0.75,
+      "recall@5": 0.75,
+      "mrr": 0.6504885057471265,
+      "median_ms": 3.2
+    },
+    "bm25": {
+      "recall@1": 0.3125,
+      "recall@3": 0.6875,
+      "recall@5": 0.875,
+      "mrr": 0.5180555555555556,
+      "median_ms": 0.1
+    },
+    "hybrid": {
+      "recall@1": 0.4375,
+      "recall@3": 0.6875,
+      "recall@5": 0.8125,
+      "mrr": 0.596124387254902,
+      "median_ms": 3.2
+    }
+  },
+  "any_chunk": {
+    "dense": {
+      "recall@1": 0.5625,
+      "recall@3": 0.75,
+      "recall@5": 0.75,
+      "mrr": 0.6504885057471265,
+      "median_ms": 3.2
+    },
+    "bm25": {
+      "recall@1": 0.3125,
+      "recall@3": 0.6875,
+      "recall@5": 0.875,
+      "mrr": 0.5180555555555556,
+      "median_ms": 0.1
+    },
+    "hybrid": {
+      "recall@1": 0.4375,
+      "recall@3": 0.6875,
+      "recall@5": 0.8125,
+      "mrr": 0.596124387254902,
+      "median_ms": 3.2
+    }
+  },
+  "rows": [
+    {
+      "id": "q01",
+      "lang": "en",
+      "subject": "statistics",
+      "chunk": "c005",
+      "acceptable": [
+        "c005"
+      ],
+      "question": "How many LinkedIn followers does MLOps MENA have according to the live LinkedIn page, and how does that compare with the number on the homepage?",
+      "top": {
+        "dense": [
+          "c005",
+          "c035",
+          "c009",
+          "c008",
+          "c049"
+        ],
+        "bm25": [
+          "c005",
+          "c049",
+          "c018",
+          "c043",
+          "c003"
+        ],
+        "hybrid": [
+          "c005",
+          "c049",
+          "c009",
+          "c006",
+          "c002"
+        ]
+      },
+      "dense": 1,
+      "dense_any": 1,
+      "bm25": 1,
+      "bm25_any": 1,
+      "hybrid": 1,
+      "hybrid_any": 1
+    },
+    {
+      "id": "q02",
+      "lang": "en",
+      "subject": "statistics",
+      "chunk": "c035",
+      "acceptable": [
+        "c035"
+      ],
+      "question": "How many videos has the YouTube channel published and how many subscribers does it have?",
+      "top": {
+        "dense": [
+          "c035",
+          "c009",
+          "c006",
+          "c037",
+          "c008"
+        ],
+        "bm25": [
+          "c006",
+          "c035",
+          "c040",
+          "c009",
+          "c043"
+        ],
+        "hybrid": [
+          "c035",
+          "c006",
+          "c009",
+          "c037",
+          "c036"
+        ]
+      },
+      "dense": 1,
+      "dense_any": 1,
+      "bm25": 2,
+      "bm25_any": 2,
+      "hybrid": 1,
+      "hybrid_any": 1
+    },
+    {
+      "id": "q03",
+      "lang": "ar-EG",
+      "subject": "courses and prices",
+      "chunk": "c021",
+      "acceptable": [
+        "c021"
+      ],
+      "question": "كورس الـ FDE بكام، وبياخد قد إيه؟",
+      "top": {
+        "dense": [
+          "c024",
+          "c048",
+          "c003",
+          "c040",
+          "c022"
+        ],
+        "bm25": [
+          "c024",
+          "c012",
+          "c002",
+          "c011",
+          "c021"
+        ],
+        "hybrid": [
+          "c024",
+          "c022",
+          "c023",
+          "c016",
+          "c002"
+        ]
+      },
+      "dense": 29,
+      "dense_any": 29,
+      "bm25": 5,
+      "bm25_any": 5,
+      "hybrid": 12,
+      "hybrid_any": 12
+    },
+    {
+      "id": "q04",
+      "lang": "ar-EG",
+      "subject": "courses and prices",
+      "chunk": "c043",
+      "acceptable": [
+        "c043"
+      ],
+      "question": "أعمل إيه عشان آخد شهادة كورس الـ MLOps Practitioner؟",
+      "top": {
+        "dense": [
+          "c043",
+          "c024",
+          "c018",
+          "c019",
+          "c036"
+        ],
+        "bm25": [
+          "c024",
+          "c002",
+          "c038",
+          "c012",
+          "c043"
+        ],
+        "hybrid": [
+          "c024",
+          "c043",
+          "c002",
+          "c038",
+          "c018"
+        ]
+      },
+      "dense": 1,
+      "dense_any": 1,
+      "bm25": 5,
+      "bm25_any": 5,
+      "hybrid": 2,
+      "hybrid_any": 2
+    },
+    {
+      "id": "q05",
+      "lang": "en",
+      "subject": "policies",
+      "chunk": "c045",
+      "acceptable": [
+        "c045"
+      ],
+      "question": "If I cancel a paid course three days after the first session and no certificate has been issued, do I get my money back?",
+      "top": {
+        "dense": [
+          "c045",
+          "c046",
+          "c018",
+          "c044",
+          "c048"
+        ],
+        "bm25": [
+          "c045",
+          "c043",
+          "c044",
+          "c046",
+          "c018"
+        ],
+        "hybrid": [
+          "c045",
+          "c046",
+          "c044",
+          "c018",
+          "c043"
+        ]
+      },
+      "dense": 1,
+      "dense_any": 1,
+      "bm25": 1,
+      "bm25_any": 1,
+      "hybrid": 1,
+      "hybrid_any": 1
+    },
+    {
+      "id": "q06",
+      "lang": "en",
+      "subject": "sessions and dates",
+      "chunk": "c047",
+      "acceptable": [
+        "c047"
+      ],
+      "question": "When is the capstone submission deadline?",
+      "top": {
+        "dense": [
+          "c048",
+          "c016",
+          "c047",
+          "c032",
+          "c020"
+        ],
+        "bm25": [
+          "c016",
+          "c040",
+          "c047",
+          "c025",
+          "c018"
+        ],
+        "hybrid": [
+          "c016",
+          "c047",
+          "c001",
+          "c048",
+          "c040"
+        ]
+      },
+      "dense": 3,
+      "dense_any": 3,
+      "bm25": 3,
+      "bm25_any": 3,
+      "hybrid": 2,
+      "hybrid_any": 2
+    },
+    {
+      "id": "q07",
+      "lang": "en",
+      "subject": "team",
+      "chunk": "c012",
+      "acceptable": [
+        "c012"
+      ],
+      "question": "Who founded MLOps MENA, and is there a co-founder?",
+      "top": {
+        "dense": [
+          "c019",
+          "c015",
+          "c011",
+          "c037",
+          "c002"
+        ],
+        "bm25": [
+          "c019",
+          "c040",
+          "c049",
+          "c018",
+          "c011"
+        ],
+        "hybrid": [
+          "c019",
+          "c011",
+          "c049",
+          "c002",
+          "c037"
+        ]
+      },
+      "dense": 25,
+      "dense_any": 25,
+      "bm25": 6,
+      "bm25_any": 6,
+      "hybrid": 16,
+      "hybrid_any": 16
+    },
+    {
+      "id": "q08",
+      "lang": "en",
+      "subject": "team",
+      "chunk": "c013",
+      "acceptable": [
+        "c013"
+      ],
+      "question": "Who leads AI research and who leads AI content?",
+      "top": {
+        "dense": [
+          "c013",
+          "c015",
+          "c011",
+          "c037",
+          "c016"
+        ],
+        "bm25": [
+          "c013",
+          "c011",
+          "c015",
+          "c040",
+          "c016"
+        ],
+        "hybrid": [
+          "c013",
+          "c011",
+          "c015",
+          "c037",
+          "c016"
+        ]
+      },
+      "dense": 1,
+      "dense_any": 1,
+      "bm25": 1,
+      "bm25_any": 1,
+      "hybrid": 1,
+      "hybrid_any": 1
+    },
+    {
+      "id": "q09",
+      "lang": "en",
+      "subject": "roadmaps",
+      "chunk": "c027",
+      "acceptable": [
+        "c027"
+      ],
+      "question": "How long does the Basic MLOps Engineer roadmap take and how much does it contain?",
+      "top": {
+        "dense": [
+          "c043",
+          "c025",
+          "c049",
+          "c029",
+          "c030"
+        ],
+        "bm25": [
+          "c043",
+          "c040",
+          "c030",
+          "c018",
+          "c027"
+        ],
+        "hybrid": [
+          "c043",
+          "c030",
+          "c049",
+          "c027",
+          "c025"
+        ]
+      },
+      "dense": 6,
+      "dense_any": 6,
+      "bm25": 5,
+      "bm25_any": 5,
+      "hybrid": 4,
+      "hybrid_any": 4
+    },
+    {
+      "id": "q10",
+      "lang": "en",
+      "subject": "roadmaps",
+      "chunk": "c026",
+      "acceptable": [
+        "c026"
+      ],
+      "question": "The homepage says the community publishes seven roadmaps. How many does the roadmaps page actually list, and how many free resources are in them?",
+      "top": {
+        "dense": [
+          "c026",
+          "c008",
+          "c028",
+          "c049",
+          "c029"
+        ],
+        "bm25": [
+          "c026",
+          "c008",
+          "c043",
+          "c018",
+          "c002"
+        ],
+        "hybrid": [
+          "c026",
+          "c008",
+          "c049",
+          "c043",
+          "c030"
+        ]
+      },
+      "dense": 1,
+      "dense_any": 1,
+      "bm25": 1,
+      "bm25_any": 1,
+      "hybrid": 1,
+      "hybrid_any": 1
+    },
+    {
+      "id": "q11",
+      "lang": "en",
+      "subject": "roadmaps",
+      "chunk": "c027",
+      "acceptable": [
+        "c027"
+      ],
+      "question": "How much time does the DevOps to MLOps Transition roadmap take?",
+      "top": {
+        "dense": [
+          "c030",
+          "c029",
+          "c043",
+          "c019",
+          "c025"
+        ],
+        "bm25": [
+          "c043",
+          "c027",
+          "c030",
+          "c049",
+          "c029"
+        ],
+        "hybrid": [
+          "c030",
+          "c043",
+          "c029",
+          "c027",
+          "c049"
+        ]
+      },
+      "dense": 6,
+      "dense_any": 6,
+      "bm25": 2,
+      "bm25_any": 2,
+      "hybrid": 4,
+      "hybrid_any": 4
+    },
+    {
+      "id": "q12",
+      "lang": "ar-EG",
+      "subject": "roadmaps",
+      "chunk": "c043",
+      "acceptable": [
+        "c043"
+      ],
+      "question": "أنا شغال DevOps، أبدأ بأنهي roadmap؟",
+      "top": {
+        "dense": [
+          "c030",
+          "c027",
+          "c043",
+          "c029",
+          "c028"
+        ],
+        "bm25": [
+          "c030",
+          "c027",
+          "c043",
+          "c049",
+          "c029"
+        ],
+        "hybrid": [
+          "c030",
+          "c027",
+          "c043",
+          "c029",
+          "c049"
+        ]
+      },
+      "dense": 3,
+      "dense_any": 3,
+      "bm25": 3,
+      "bm25_any": 3,
+      "hybrid": 3,
+      "hybrid_any": 3
+    },
+    {
+      "id": "q13",
+      "lang": "ar",
+      "subject": "sessions and dates",
+      "chunk": "c033",
+      "acceptable": [
+        "c033"
+      ],
+      "question": "متى كانت جلسة Docker Deep Dive، وكم كانت مدتها، ومن قدّمها؟",
+      "top": {
+        "dense": [
+          "c033",
+          "c022",
+          "c031",
+          "c034",
+          "c019"
+        ],
+        "bm25": [
+          "c033",
+          "c031",
+          "c030",
+          "c049",
+          "c027"
+        ],
+        "hybrid": [
+          "c033",
+          "c031",
+          "c022",
+          "c030",
+          "c049"
+        ]
+      },
+      "dense": 1,
+      "dense_any": 1,
+      "bm25": 1,
+      "bm25_any": 1,
+      "hybrid": 1,
+      "hybrid_any": 1
+    },
+    {
+      "id": "q14",
+      "lang": "en",
+      "subject": "book club and paper club",
+      "chunk": "c016",
+      "acceptable": [
+        "c016"
+      ],
+      "question": "What was the second Paper Club episode, who presented it and how long is it?",
+      "top": {
+        "dense": [
+          "c016",
+          "c031",
+          "c040",
+          "c039",
+          "c042"
+        ],
+        "bm25": [
+          "c040",
+          "c016",
+          "c018",
+          "c041",
+          "c043"
+        ],
+        "hybrid": [
+          "c016",
+          "c040",
+          "c039",
+          "c041",
+          "c042"
+        ]
+      },
+      "dense": 1,
+      "dense_any": 1,
+      "bm25": 2,
+      "bm25_any": 2,
+      "hybrid": 1,
+      "hybrid_any": 1
+    },
+    {
+      "id": "q15",
+      "lang": "en",
+      "subject": "book club and paper club",
+      "chunk": "c039",
+      "acceptable": [
+        "c039"
+      ],
+      "question": "Which book is the Book Club reading, who presents it, and in what language is the discussion?",
+      "top": {
+        "dense": [
+          "c039",
+          "c040",
+          "c016",
+          "c041",
+          "c042"
+        ],
+        "bm25": [
+          "c040",
+          "c016",
+          "c039",
+          "c018",
+          "c038"
+        ],
+        "hybrid": [
+          "c040",
+          "c039",
+          "c016",
+          "c042",
+          "c041"
+        ]
+      },
+      "dense": 1,
+      "dense_any": 1,
+      "bm25": 3,
+      "bm25_any": 3,
+      "hybrid": 2,
+      "hybrid_any": 2
+    },
+    {
+      "id": "q16",
+      "lang": "ar-EG",
+      "subject": "FAQ",
+      "chunk": "c044",
+      "acceptable": [
+        "c044"
+      ],
+      "question": "لو دفعت، بيتأكد الدفع في قد إيه؟",
+      "top": {
+        "dense": [
+          "c048",
+          "c040",
+          "c044",
+          "c024",
+          "c018"
+        ],
+        "bm25": [
+          "c034",
+          "c030",
+          "c018",
+          "c012",
+          "c045"
+        ],
+        "hybrid": [
+          "c018",
+          "c045",
+          "c034",
+          "c024",
+          "c012"
+        ]
+      },
+      "dense": 3,
+      "dense_any": 3,
+      "bm25": 45,
+      "bm25_any": 45,
+      "hybrid": 17,
+      "hybrid_any": 17
+    }
+  ],
+  "latency_ms": {
+    "dense": {
+      "median": 3.2,
+      "max": 3519.8
+    },
+    "bm25": {
+      "median": 0.1,
+      "max": 0.3
+    },
+    "hybrid": {
+      "median": 3.2,
+      "max": 5.2
+    }
+  }
+}

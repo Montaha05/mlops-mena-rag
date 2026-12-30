@@ -1,0 +1,13 @@
+# Deploy: see bot/README.md. The two secrets are NOT in this file.
+name = "mlops-mena-bot"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# No bindings, no KV, no D1: the worker is stateless.
+# Set the secrets once, from the shell:
+#   npx wrangler secret put TELEGRAM_BOT_TOKEN
+#   npx wrangler secret put TELEGRAM_WEBHOOK_SECRET
+
+# Keep the Worker logs so a real message can be traced after the fact.
+[observability]
+enabled = true
