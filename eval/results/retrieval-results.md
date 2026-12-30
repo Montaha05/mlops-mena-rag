@@ -4,16 +4,16 @@ chunks: 50 · questions: 16 · model: multilingual-e5-small (int8 ONNX)
 Strict: the chunk each question names
 method      R@1    R@3    R@5    MRR  median ms
 -----------------------------------------------
-dense      0.56   0.75   0.75  0.650        3.2
+dense      0.56   0.75   0.75  0.650        3.1
 bm25       0.31   0.69   0.88  0.518        0.1
-hybrid     0.44   0.69   0.81  0.596        3.2
+hybrid     0.44   0.69   0.81  0.596        2.8
 
 Any chunk that carries the fact
 method      R@1    R@3    R@5    MRR  median ms
 -----------------------------------------------
-dense      0.56   0.75   0.75  0.650        3.2
+dense      0.56   0.75   0.75  0.650        3.1
 bm25       0.31   0.69   0.88  0.518        0.1
-hybrid     0.44   0.69   0.81  0.596        3.2
+hybrid     0.44   0.69   0.81  0.596        2.8
 
 --- English questions only (11) ---
   dense   strict R@1 0.64 MRR 0.701   any R@1 0.64 MRR 0.701

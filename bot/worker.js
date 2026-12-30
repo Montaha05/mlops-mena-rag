@@ -197,7 +197,9 @@ export function renderBranch(done) {
     const pages = (item.pages || []).join(', ');
     return where + (pages ? ' · ' + pageWord + ' ' + pages : '');
   });
-  const source = esc(label + ': ' + whereParts.join(' · '));
+  // The source line is metadata, not part of the answer: italic sets it apart without
+  // shouting, and it keeps the three-part shape (answer, source, quote) intact.
+  const source = '<i>' + esc(label + ': ' + whereParts.join(' · ')) + '</i>';
 
   if (out.status !== 'answered') {
     let text = esc(plain(out.message));
@@ -223,7 +225,7 @@ export function renderBranch(done) {
 
   // The extractive path stands in: the quote is the answer, and one sentence says why.
   const marker = datedMarker(out.quote);
-  const sourceDated = marker ? source + ' \u00b7 ' + esc(marker) : source;
+  const sourceDated = marker ? source.replace('</i>', ' \u00b7 ' + esc(marker) + '</i>') : source;
   let text = quote + '\n\n' + sourceDated + (done.note ? '\n\n' + esc(done.note) : '');
   if (text.length > LIMIT) text = text.slice(0, LIMIT - 1) + '\u2026';
   return text;
@@ -262,12 +264,15 @@ export default {
 
     let reply;
     if (text.startsWith('/start') || text.startsWith('/help')) {
-      reply = 'اسألني عن MLOps MENA: الكورسات والأسعار والـroadmaps والسيشنز والسياسات والفريق. ' +
-              'بجاوب باقتباس من قاعدة المعرفة ومعاه القسم والصفحة، ولو الإجابة مش موجودة بقول كده ' +
+      // The first thing a new user sees: what it answers, and two questions to try.
+      reply = '<b>بوت بيجاوب من قاعدة معرفة MLOps MENA</b> (١٩ صفحة، عربي وإنجليزي). ' +
+              'كل إجابة اقتباس من الملف مع القسم والصفحة، ولو الإجابة مش موجودة بقول كده ' +
               'وبوجّهك لقنوات المجتمع.\n\n' +
-              'Ask me about MLOps MENA: courses, prices, roadmaps, sessions, policies, the team. ' +
-              'I quote the knowledge base and show the section and page; when it is not there, ' +
-              'I say so and point you to the community channels.';
+              'كل رد بيجي على تلات أجزاء: الإجابة، وبعدها سطر المصدر (القسم والصفحة)، ' +
+              'وبعدها الاقتباس مطوي، دوس عليه يتفتح.\n\n' +
+              '<b>جرّب:</b>\n• كام عدد الـroadmaps؟\n' +
+              '• How many LinkedIn followers does MLOps MENA have?\n\n' +
+              'Ask in Arabic or English; the answer comes back as a quote with its section and page.';
     } else if (text.startsWith('/about')) {
       reply = 'بوت مبني على قاعدة معرفة MLOps MENA (19 صفحة، عربي وإنجليزي): بحث BM25 ومحرك ' +
               'اقتباس بدون أي موديل لغوي، فكل إجابة نص من الملف نفسه.\n\n' +

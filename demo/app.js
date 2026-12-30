@@ -37,7 +37,7 @@
     b.type = 'button';
     b.className = off ? 'plain off' : 'plain';
     b.dir = 'auto';
-    b.textContent = off ? text + ' — not in the document' : text;
+    b.textContent = off ? text + ' Not in the document' : text;
     b.addEventListener('click', function () {
       input.value = text;
       ask(text);

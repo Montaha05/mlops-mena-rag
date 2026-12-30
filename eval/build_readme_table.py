@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the 20-question table in README.md from the evaluation's own output.
+"""Write the 20-question table in docs/evaluation.md from the evaluation's own output.
 
 The README's table must not be typed by hand: it would drift from the score the
 moment a question changes. This script reads `answer-results.json` - the file
@@ -21,7 +21,7 @@ import sys  # noqa: E402
 
 BEGIN = '<!-- BEGIN EVAL TABLE -->'
 END = '<!-- END EVAL TABLE -->'
-README = paths.README
+README = paths.ROOT / 'docs' / 'evaluation.md'
 RESULTS = paths.RESULTS_JSON
 
 
@@ -88,13 +88,13 @@ def main():
     table = build(data['rows'], data)
     text = README.read_text(encoding='utf-8')
     if BEGIN not in text or END not in text:
-        print(f'README.md has no {BEGIN} … {END} block to fill')
+        print(f'docs/evaluation.md has no {BEGIN} … {END} block to fill')
         return 1
     start = text.index(BEGIN) + len(BEGIN)
     stop = text.index(END)
     new = text[:start] + '\n' + table + '\n' + text[stop:]
     README.write_text(new, encoding='utf-8')
-    print(f'README.md: wrote {len(data["rows"])} rows from {RESULTS.name} '
+    print(f'docs/evaluation.md: wrote {len(data["rows"])} rows from {RESULTS.name} '
           f'({data["pass"]}/{data["total"]} pass)')
     return 0
 

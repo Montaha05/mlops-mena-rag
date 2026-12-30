@@ -1,6 +1,8 @@
-pymupdf>=1.24
-pdfplumber>=0.11
-numpy>=1.26
-faiss-cpu>=1.8          # the vector store; src/retrieval.py falls back to numpy if it is absent
-onnxruntime>=1.17
-tokenizers>=0.15
+# Pinned to the versions the measurements in docs/evaluation.md were taken with.
+# CPU only; no paid service is required to run anything here.
+pymupdf==1.28.2
+pdfplumber==0.11.10
+numpy==2.2.6
+faiss-cpu==1.16.1        # the vector store; src/retrieval.py falls back to numpy if it is absent
+onnxruntime==1.23.2
+tokenizers==0.23.3

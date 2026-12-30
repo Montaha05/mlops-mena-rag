@@ -7,7 +7,7 @@
       "recall@3": 0.75,
       "recall@5": 0.75,
       "mrr": 0.6504885057471265,
-      "median_ms": 3.2
+      "median_ms": 3.1
     },
     "bm25": {
       "recall@1": 0.3125,
@@ -21,7 +21,7 @@
       "recall@3": 0.6875,
       "recall@5": 0.8125,
       "mrr": 0.596124387254902,
-      "median_ms": 3.2
+      "median_ms": 2.8
     }
   },
   "any_chunk": {
@@ -30,7 +30,7 @@
       "recall@3": 0.75,
       "recall@5": 0.75,
       "mrr": 0.6504885057471265,
-      "median_ms": 3.2
+      "median_ms": 3.1
     },
     "bm25": {
       "recall@1": 0.3125,
@@ -44,7 +44,7 @@
       "recall@3": 0.6875,
       "recall@5": 0.8125,
       "mrr": 0.596124387254902,
-      "median_ms": 3.2
+      "median_ms": 2.8
     }
   },
   "rows": [
@@ -675,16 +675,16 @@
   ],
   "latency_ms": {
     "dense": {
-      "median": 3.2,
-      "max": 3519.8
+      "median": 3.1,
+      "max": 3523.6
     },
     "bm25": {
       "median": 0.1,
       "max": 0.3
     },
     "hybrid": {
-      "median": 3.2,
-      "max": 5.2
+      "median": 2.8,
+      "max": 5.5
     }
   }
 }

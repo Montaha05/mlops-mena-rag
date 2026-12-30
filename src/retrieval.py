@@ -126,7 +126,7 @@ class Retriever:
                     f"Embedding model not found at '{self.model_dir}' ({exc}).\n"
                     "Put intfloat/multilingual-e5-small (ONNX int8 export, "
                     "onnx/model_quantized.onnx + tokenizer.json) there, or run with "
-                    "--method bm25 to use lexical search only.")
+                    "--method=bm25 to use lexical search only.")
         return self._embedder
 
     @property
